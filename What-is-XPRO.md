@@ -1,7 +1,7 @@
 [<<< Home](https://github.com/Spark-Concepts/xPRO/wiki) --- [To xPRO Start Page >>>](xPRO-Start)<br><br>
 <img src="http://cdn1.bigcommerce.com/n-ou1isn/hyslicv8/products/92/images/380/Labeled_website__65743.1409709467.1280.1280.jpg?c=2">
 
-The TinyG project is a multi-axis motion control system. It is designed for CNC applications and other applications that require highly precise motion control. TinyG is meant to be a complete embedded solution for small/medium motor control. Here are some of the main features of the v8 hardware.
+The xPRO project is a multi-axis motion control system. It is designed for CNC applications and other applications that require highly precise motion control. xPRO is meant to be a complete embedded solution for small/medium motor control. Here are some of the main features of the 2v2 hardware.
 
 * Integrated motion control system with embedded microcontroller (Atmel ATmega328) 
 * 4 stepper motor drivers ([TI DRV8825](http://www.ti.com/product/drv8825)) integrated on a single board 
@@ -16,15 +16,15 @@ The TinyG project is a multi-axis motion control system. It is designed for CNC 
 * Quickly connect to [Stepper Motors](http://cdn2.bigcommerce.com/n-ou1isn/hyslicv8/products/88/images/411/DSC_0213_websized__21113.1410223082.1280.1280.png) and [limit switches](http://cdn1.bigcommerce.com/server2300/itwgldve/products/175/images/939/DSC03131__77781.1405390008.1280.1280.JPG) with 3.5mm screw terminals
 * Expansion port for coming upgrades (handheld jog controller, integrated spindle speed control, etc.)
 
-(*For CNC applications we recommend RN42-XV  **5V output available with ATX PSU) 
+(*For CNC applications we recommend RN42-XV / **5V output available with ATX PSU) 
 
 ## Hardware and Other Technical Details
-xPRO is up to version 2.2 (2v2) PRODUCTION boards, which are reflected in the xPRO hardware specs. 
+xPRO version 2.2 (2v2) PRODUCTION boards are reflected in the xPRO hardware specs. 
 
 * Atmel ATmega328 running at 16 Mhz 
-* USB via FTDI - runs 9,600 baud by default w/ GRBL version 0.8c 
+* USB via FTDI - (9,600 baud w/ GRBL version 0.8c) 
 * GPIO ports provide 3 inputs for limit / homing switches, 3 additional inputs for start/stop, reset and abort plus 3 output ports for spindle speed / direction, coolant or other uses 
-* [ISP programming connector (3x2) - Note: Requires [Atmel AVRISP MKii programmer](http://store.atmel.com/PartDetail.aspx?q=p:10500054#tc:description), ATMEL-ICE or other programmer with PDI capability.
+* [ISP programming connector](http://support.atmel.no/knowledgebase/avrstudiohelp/mergedProjects/JTAGICEmkII/mkII/Images/ISP_connector.gif) (3x2) - Note: Requires [Atmel AVRISP MKii programmer](http://store.atmel.com/PartDetail.aspx?q=p:10500054#tc:description), ATMEL-ICE or other programmer with PDI capability.
 
 ## TinyG and grbl are related but not the same
 People ask what's the difference. Here's an attempt to explain that.

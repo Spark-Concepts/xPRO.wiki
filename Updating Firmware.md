@@ -1,6 +1,10 @@
 [<<< What is xPRO](https://github.com/Spark-Concepts/xPRO/wiki/What-is-XPRO) --- [To xPRO Hook-up Page >>>](xPRO-Start)<br><br>
-Method 3 - Use AVR Studio 4 to load grbl onto your Arduino.
-This is the most "involved" way to load grbl onto your Arduino, but also the most flexible. This method requires that you have access to a Windows based machine (or a Windows VM), download AVR Studio 4 and have access to an AVRISPMKII programmer. If any of the above mentioned requirements seem unknown to you you might want to use method 1 or 2 instead.   
+## Update firmware using AVR Studio with an AVRISPMKII programmer
+## Update firmware using [Arduino UNO configured as an ISP](http://arduino.cc/en/Tutorial/ArduinoISP)
+## Turn your xPRO into an Arduino
+
+# Method 1: Use AVR Studio or Arduino IDE to load grbl onto your xPRO
+Updating your xPRO firmware requires that you download AVR Studio or Arduino IDE and have access to an AVRISPMKII programmer or use an [Arduino UNO configured as an ISP](http://arduino.cc/en/Tutorial/ArduinoISP). If any of the above mentioned requirements seem unknown to you you might want to use method 1 or 2 instead.   
 
 Method 3 instructions can be found: here/
 

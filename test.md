@@ -1,0 +1,19 @@
+
+
+Method 3 - Use AVR Studio 4 to load grbl onto your Arduino.
+This is the most "involved" way to load grbl onto your Arduino, but also the most flexible. This method requires that you have access to a Windows based machine (or a Windows VM), download AVR Studio 4 and have access to an AVRISPMKII programmer. If any of the above mentioned requirements seem unknown to you you might want to use method 1 or 2 instead.   
+
+Method 3 instructions can be found: here/
+
+PROS
+•Able to update grbl to future firmware versions as many times as needed / you like. 
+•You can use any version of the Arduino UNO to load grbl onto.
+
+
+CONS
+•Requires the use of Windows. 
+•Requires registration at AVR to download AVR Studio 4. 
+•Requires the purchase of an [http://www.mouser.com/Search/ProductDetail.aspx?qs=sGAEpiMZZMsaJrqdZ%252b6EWyua%252bG%2FwcOQP26MNKN%252bCIDE%3D AVRISP mkII]. ($33.75) 
+•YOU have to walk through the loading steps to load grbl. 
+•If you click any wrong settings in AVR Studio (fuse sections) you can brick your Arduino.'''
+'''

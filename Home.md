@@ -23,15 +23,10 @@ Please come visit / join any or all of the above.
 * [Firmware Download Page](http://synthetos.github.io/)
 
 ### Discussion Topics and Reference Pages
-* [Gcode Supported by xPRO](Gcode-Support)
-* [Command Line Operation](xPRO-Command-Line)
-* [Status Reports](Status-Reports)
-* [Status Codes](xPRO-Status-Codes)
-* [Units Modes - Inches and Millimeters](Inch-and-Millimeter-Units-Mode)
-* [Feedhold and Cycle Start (Pause and Resume)](xPRO-Feedhold-and-Resume)
-* [OX Notes](xPRO-OX-Notes) and [Example OX Setup](xPRO-OX-Setup)
-* [xPRO Data Sheets](https://github.com/synthetos/TinyG/wiki/Data-Sheets)
+* [xPRO Data Sheets](xPRO Data-Sheets)
 * [Hardware and Mechanical](xPRO-Hardware-Information)
+* [G-Code](http://www.openbuilds.com/threads/g-code.356/)
+* [Example OX CNC Build](http://www.openbuilds.com/builds/openbuilds-ox-cnc-machine.341/)
 * [Licensing](xPRO-Licensing)
 
 ### Resources

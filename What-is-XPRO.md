@@ -23,6 +23,6 @@ xPRO version 2.2 (2v2) PRODUCTION boards are reflected in the xPRO hardware spec
 
 * Atmel ATmega328 running at 16 Mhz 
 * USB via [FTDI](http://www.ftdichip.com/Products/ICs/FT232R.htm) - (300 baud to 3 Megabaud) 
-* GPIO ports provide 3 inputs for limit / homing switches, 3 additional inputs for start/stop, reset and abort plus 3 output ports for spindle speed / direction, coolant or other uses 
+* [GPIO](http://en.wikipedia.org/wiki/General-purpose_input/output) ports provide 3 inputs for limit / homing switches, 3 additional inputs for start/stop, reset and abort plus 3 output ports for spindle speed / direction, coolant or other uses 
 * [ISP programming connector](http://support.atmel.no/knowledgebase/avrstudiohelp/mergedProjects/JTAGICEmkII/mkII/Images/ISP_connector.gif) (3x2) - Note: Requires [Atmel AVRISP MKii programmer](http://store.atmel.com/PartDetail.aspx?q=p:10500054#tc:description), [ATMEL-ICE](http://www.atmel.com/tools/atatmel-ice.aspx) or other programmer with [PDI capability](http://en.wikipedia.org/wiki/Atmel_AVR#Programming_interfaces).
 

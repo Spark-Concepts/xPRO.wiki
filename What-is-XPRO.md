@@ -1,4 +1,6 @@
 [<<< Home](https://github.com/Spark-Concepts/xPRO/wiki) --- [To xPRO Start Page >>>](xPRO-Start)<br><br>
+<img src="http://cdn1.bigcommerce.com/n-ou1isn/hyslicv8/products/92/images/380/Labeled_website__65743.1409709467.1280.1280.jpg?c=2">
+
 The TinyG project is a multi-axis motion control system. It is designed for CNC applications and other applications that require highly precise motion control. TinyG is meant to be a complete embedded solution for small/medium motor control. Here are some of the main features of the v8 hardware.
 
 * Integrated motion control system with embedded microcontroller (Atmel ATmega328) 
@@ -14,44 +16,15 @@ The TinyG project is a multi-axis motion control system. It is designed for CNC 
 * Quickly connect to [Stepper Motors](http://cdn2.bigcommerce.com/n-ou1isn/hyslicv8/products/88/images/411/DSC_0213_websized__21113.1410223082.1280.1280.png) and [limit switches](http://cdn1.bigcommerce.com/server2300/itwgldve/products/175/images/939/DSC03131__77781.1405390008.1280.1280.JPG) with 3.5mm screw terminals
 * Expansion port for coming upgrades (handheld jog controller, integrated spindle speed control, etc.)
 
-(*For CNC applications we recommend RN42-XV)
-(**5V output available with ATX PSU) 
-
-
-## Gcode Support
-TinyG implements a sub-set of the NIST RS274v3/ngc dialect of Gcode.<br>
-See [Gcode Support](Gcode-Support) for details.<br>
-We try to adhere as closely as possible to the NIST Gcode and LinuxCNC Gcode specifications:
-
-* [Kramer's NIST RS274NGCv3 Gcode Specification](http://technisoftdirect.com/catalog/download/RS274NGC_3.pdf)<br>
-* [LinuxCNC Gcode Specification](http://www.linuxcnc.org/docs/2.4/html/gcode_main.html)<br>
-
-## Additional CNC features
-* Feedhold and cycle start with full planning (pause and resume motion) 
-* Homing cycle
-* Probing
-* Jogging support
-* Feedhold and resume (cycle start)
-* Various stepper motor power management modes 
-* Real-time status reports for DRO style readouts
-* Independent, per-axis control of jerk, maximum seek and feed rate and other parameters to enable fine tuning a wide variety of machine types 
-* Axis/motor mapping to support dual gantry and other configurations (e.g. XYYZ, XYZA, XYZC...) 
-* Non-cartesian inverse kinematics are supported at the C code level
-
-## Programming support
-TinyG codebase is written in commented C, open source (GPLv2 with some exceptions that loosen that up a bit), and was originally forked from grbl. A special thank you to Simen Svale Skogsrud and Sonny Jeon for making grbl available and continuing the good work.
-
-* Code is written in well commented C. Compiles under avrGCC in AtmelStudio6 and native AVRGCC environments such as Xcode.
-* Entire code base is open source, available at the [Synthetos Github](https://github.com/synthetos/tinyg)
-* See [TinyG Support Forum](https://www.synthetos.com/forum/tinyg/) if you need help 
+(*For CNC applications we recommend RN42-XV  **5V output available with ATX PSU) 
 
 ## Hardware and Other Technical Details
-TinyG is up to version 8 (v8) PRODUCTION boards, which are reflected in the TinyG hardware specs. We also have gShield available, which is a 3 axis "no CPU" version of TinyG with 3 axes of stepper controller that plugs onto an Arduino as a shield and runs grbl. TinyG hardware has:
+xPRO is up to version 2.2 (2v2) PRODUCTION boards, which are reflected in the xPRO hardware specs. 
 
-* Atmel ATxmega192A3 running at 32 Mhz 
-* USB via FTDI - runs 115,200 baud by default 
-* GPIO ports provide 8 inputs for limit / homing switches, plus 4 output ports for spindle, coolant or other uses 
-* PDI programming connector (3x2) - Note: Requires Atmel AVRISP MKii programmer, ATMEL-ICE or other programmer with PDI capability.
+* Atmel ATmega328 running at 16 Mhz 
+* USB via FTDI - runs 9,600 baud by default w/ GRBL version 0.8c 
+* GPIO ports provide 3 inputs for limit / homing switches, 3 additional inputs for start/stop, reset and abort plus 3 output ports for spindle speed / direction, coolant or other uses 
+* [ISP programming connector (3x2) - Note: Requires [Atmel AVRISP MKii programmer](http://store.atmel.com/PartDetail.aspx?q=p:10500054#tc:description), ATMEL-ICE or other programmer with PDI capability.
 
 ## TinyG and grbl are related but not the same
 People ask what's the difference. Here's an attempt to explain that.

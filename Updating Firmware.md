@@ -1,5 +1,4 @@
 
-
 Method 3 - Use AVR Studio 4 to load grbl onto your Arduino.
 This is the most "involved" way to load grbl onto your Arduino, but also the most flexible. This method requires that you have access to a Windows based machine (or a Windows VM), download AVR Studio 4 and have access to an AVRISPMKII programmer. If any of the above mentioned requirements seem unknown to you you might want to use method 1 or 2 instead.   
 

@@ -8,7 +8,7 @@ The wiki has info for the current version of the CNC xPRO, which is the v2.2 har
 ![Version 2.2 of the xPRO board](http://cdn1.bigcommerce.com/n-ou1isn/hyslicv8/products/92/images/350/IMG_5158_NEW__17115.1406345536.1280.1280.jpg)
 
 For general support use the [Spark-Concepts Forums](http://www.spark-concepts.com/forums/)
-The forum is for general questions about how to setup and use xPRO. Sometimes the questions end up in the [Openbuilds Discussions](http://www.openbuilds.com/threads/cnc-xpro-driver.487/) or [KickStarter Comments](https://www.kickstarter.com/projects/484774463/cnc-xpro-driver/comments). Feel free to post github issues as you see fit, but more people read the forums, so if you are looking for help the forum is probably a better choice.
+. The forum is for projects and general questions about how to setup and use xPRO. Sometimes the questions end up in the [Openbuilds Discussions](http://www.openbuilds.com/threads/cnc-xpro-driver.487/) or [KickStarter Comments](https://www.kickstarter.com/projects/484774463/cnc-xpro-driver/comments). Feel free to post github issues as you see fit, but more people read the forums, so if you are looking for help the forum is probably a better choice.
 
 Please come visit / join any or all of the above.
 

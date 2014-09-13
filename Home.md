@@ -1,8 +1,8 @@
 **Take your CNC router to the next level with Spark Concepts' original CNC xPRO driver**
 
-Welcome to the xPRO wiki!
+Welcome to the CNC xPRO wiki!
 
-This wiki is the xPRO user manual and hook-up guide. We (Spark Concepts) maintain it, but it's an open wiki. If you want to post wiki-type stuff, feel free to do it here. Please let us know via a github Issue if it's anything major. Github Issues are good for requested changes and discussions.
+This wiki is the CNC xPRO user manual and hook-up guide. We (Spark Concepts) maintain it, but it's an open wiki. If you want to post wiki-type stuff, feel free to do it here. Please let us know via a github Issue if it's anything major. Github Issues are good for requested changes and discussions.
 
 The wiki has info for the current version of the CNC xPRO (100% GRBL compatible & comes pre-loaded with GRBL version 0.8c)
 ![Version 2.2 of the xPRO board](http://cdn1.bigcommerce.com/n-ou1isn/hyslicv8/products/92/images/350/IMG_5158_NEW__17115.1406345536.1280.1280.jpg)

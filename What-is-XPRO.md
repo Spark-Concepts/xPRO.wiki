@@ -7,7 +7,7 @@ The xPRO project is a multi-axis motion control system. It is designed for CNC a
 * 4 stepper motor drivers ([TI DRV8825](http://www.ti.com/product/drv8825)) integrated on a single board 
 * Stepper drivers handle 2.5 amps per winding which will handle [NEMA17](http://www.spark-concepts.com/nema-17-stepper-motor/) motors and most [NEMA23s](http://www.spark-concepts.com/nema-23-stepper-motor/)
 * Accepts Gcode from USB port or Wireless (XBee, WiFly, or RN42)*, and interprets it locally on the board 
-* 4-axis ready (3-axis control with GRBL version 0.8c - 4th axis may be cloned; XYZ + cloned)
+* 4-axis ready (3-axis control with GRBL version 0.8c - 4th axis may be cloned; XYZ + clone axis)
 * Microstepping up to 1/32 
 * 100% [GRBL version 0.8c](https://github.com/grbl/grbl) compatible
 * Capable of powering from [ATX PSU](http://en.wikipedia.org/wiki/ATX#Power_supply) or dedicated [12-24V power supply](http://cdn1.bigcommerce.com/server2300/itwgldve/products/108/images/416/Power_supply_12V_30A_11__66927.1405390177.1280.1280.jpg)

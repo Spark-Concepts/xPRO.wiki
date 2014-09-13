@@ -1,14 +1,21 @@
-[<<< Home](https://github.com/Spark-Concepts/xPRO/wiki) --- [To TinyG Start Page >>>](TinyG-Start)<br><br>
+[<<< Home](https://github.com/Spark-Concepts/xPRO/wiki) --- [To xPRO Start Page >>>](xPRO-Start)<br><br>
 The TinyG project is a multi-axis motion control system. It is designed for CNC applications and other applications that require highly precise motion control. TinyG is meant to be a complete embedded solution for small/medium motor control. Here are some of the main features of the v8 hardware.
 
-* Integrated motion control system with embedded microcontroller (Atmel ATxmega192) 
-* 4 stepper motor drivers (TI DRV8818) integrated on a ~4 inch square board 
+* Integrated motion control system with embedded microcontroller (Atmel ATmega328) 
+* 4 stepper motor drivers ([TI DRV8825](http://www.ti.com/product/drv8825)) integrated on a single board 
 * Stepper drivers handle 2.5 amps per winding which will handle NEMA17 motors and most NEMA23s
-* Accepts Gcode from USB port and interprets it locally on the board 
-* 6-axis control (XYZ + ABC rotary axes) maps to any 4 motors
-* Constant jerk acceleration planning (3rd order S curves) for smooth and fast motion transitions
-* Very smooth step pulse generation using phase-optimized fractional-step DDA running at 50 Khz with very low jitter
-* Microstepping up to 1/8 (optimized DDA makes this smoother than many 1/16 implementations)
+* Accepts Gcode from USB port or Wireless (XBee, WiFly, or RN42)*, and interprets it locally on the board 
+* 4-axis control (XYZ + cloned or independent axis)
+* Microstepping up to 1/32 
+* 100% [GRBL version 0.8c](https://github.com/grbl/grbl) compatible
+* Capable of powering from [ATX PSU](http://en.wikipedia.org/wiki/ATX#Power_supply) or dedicated 12V-24V two wire power supply
+* Emergency Stop to cut all motor power (with optional override)
+* 12V and 5V** outputs for powering peripherals (fans, pumps, vacuums)
+* Quickly connect to Stepper Motors and limit switches with 3.5mm screw terminals
+* Expansion port for coming upgrades (handheld jog controller, integrated spindle speed control, etc.)
+(*For CNC applications we recommend RN42-XV)
+(**5V output available with ATX PSU) 
+
 
 ## Gcode Support
 TinyG implements a sub-set of the NIST RS274v3/ngc dialect of Gcode.<br>

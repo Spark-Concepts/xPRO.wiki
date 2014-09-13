@@ -19,7 +19,7 @@ Please come visit / join any or all of the above.
 * [Troubleshooting](Troubleshooting)
 
 ### Programming and Updating Firmware
-* [Updating Firmware](https://github.com/synthetos/TinyG/wiki/TinyG-Updating-Firmware)
+* [Updating Firmware (GRBL)](https://github.com/synthetos/TinyG/wiki/TinyG-Updating-Firmware)
 * [Firmware Download Page](http://synthetos.github.io/)
 
 ### Discussion Topics and Reference Pages

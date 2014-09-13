@@ -14,16 +14,11 @@ Please come visit / join any or all of the above.
 
 ### Getting Started and Basic Setup
 * [What is xPRO?](What-is-XPRO) -  A hardware description
-* [xPRO Start Page](xPRO-Start)
 * [Connecting xPRO](Connecting-xPRO)
 * [Configuring xPRO](xPRO-Configuration)
-* [Sending Gcode Files](xPRO-Sending-Files)
 * [Troubleshooting](Troubleshooting)
 
-### More Setup, Tuning, and Specialized Uses
-* [More Setup Info](Initial-Setup)
-* [xPRP Tuning](xPRO-Tuning)
-* [Homing and Limit Switch setup] (Homing-and-Limits-Description-and-Operation) and [Troubleshooting Homing](Homing-and-Limits-Setup-and-Troubleshooting)
+### Programming and Updating Firmware
 * [Updating Firmware](https://github.com/synthetos/TinyG/wiki/TinyG-Updating-Firmware)
 * [Firmware Download Page](http://synthetos.github.io/)
 

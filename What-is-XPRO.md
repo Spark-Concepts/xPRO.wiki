@@ -1,4 +1,4 @@
-[<<< Home](https://github.com/Spark-Concepts/xPRO/wiki) --- [To xPRO Start Page >>>](xPRO-Start)<br><br>
+[<<< Home](https://github.com/Spark-Concepts/xPRO/wiki) --- [To Update Firmware Page >>>](https://github.com/Spark-Concepts/xPRO/wiki/Updating-Firmware)<br><br>
 <img src="http://cdn1.bigcommerce.com/n-ou1isn/hyslicv8/products/92/images/380/Labeled_website__65743.1409709467.1280.1280.jpg?c=2">
 
 The xPRO project is a multi-axis motion control system. It is designed for CNC applications and other applications that require highly precise motion control. xPRO is meant to be a complete embedded solution for small/medium motor control. Here are some of the main features of the 2v2 hardware.

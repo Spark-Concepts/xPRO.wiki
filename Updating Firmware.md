@@ -1,5 +1,6 @@
 [<<< What is xPRO](https://github.com/Spark-Concepts/xPRO/wiki/What-is-XPRO) --- [To xPRO Hook-up Page >>>](xPRO-Start)<br><br>
 ## Update firmware using AVR Studio with an AVRISPMKII programmer
+https://github.com/Spark-Concepts/xPRO/blob/master/wiki/XLoader.JPG
 ## Update firmware using [XLoader](http://xloader.russemotto.com/)
 ## Update firmware using [Arduino UNO configured as an ISP](http://arduino.cc/en/Tutorial/ArduinoISP)
 ## Turn your xPRO into an Arduino

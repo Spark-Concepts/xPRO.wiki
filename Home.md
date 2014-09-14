@@ -13,8 +13,8 @@ For general support use the [Spark-Concepts Forums](http://www.spark-concepts.co
 Please come visit / join any or all of the above.
 
 ### Getting Started and Basic Setup
-* [What is xPRO?](What-is-CNC-XPRO) -  A hardware description
-* [Connecting xPRO](Connecting-CNC-xPRO)
+* [What is xPRO?](1. What-is-CNC-XPRO) -  A hardware description
+* [Connecting xPRO](2. Connecting-CNC-xPRO)
 * [Configuring xPRO](CNC-xPRO-Configuration)
 * [Troubleshooting](Troubleshooting)
 

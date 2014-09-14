@@ -20,7 +20,7 @@ Please come visit / join any or all of the above.
 
 ### Programming and Updating Firmware
 * [Updating Firmware (GRBL)]
-* [Firmware Download Page](http://synthetos.github.io/)
+* [Firmware Download Page](https://github.com/Spark-Concepts/xPRO/tree/master/Firmware)
 
 ### Discussion Topics and Reference Pages
 * [xPRO Data Sheets](xPRO Data-Sheets)

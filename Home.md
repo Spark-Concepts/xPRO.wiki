@@ -13,9 +13,9 @@ For general support use the [Spark-Concepts Forums](http://www.spark-concepts.co
 Please come visit / join any or all of the above.
 
 ### Getting Started and Basic Setup
-* [What is xPRO?](What-is-XPRO) -  A hardware description
-* [Connecting xPRO](Connecting-xPRO)
-* [Configuring xPRO](xPRO-Configuration)
+* [What is xPRO?](What-is-CNC-XPRO) -  A hardware description
+* [Connecting xPRO](Connecting-CNC-xPRO)
+* [Configuring xPRO](CNC-xPRO-Configuration)
 * [Troubleshooting](Troubleshooting)
 
 ### Programming and Updating Firmware

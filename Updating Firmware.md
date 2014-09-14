@@ -7,7 +7,7 @@ This wiki is the CNC xPRO user manual and hook-up guide. We (Spark Concepts) mai
 ![XLoader](https://github.com/Spark-Concepts/xPRO/blob/master/wiki/XLoader.JPG)
 
 [XLoader](http://xloader.russemotto.com/) is a simple program that can be used to upload your own [*.hex files](https://github.com/Spark-Concepts/xPRO/tree/master/Firmware) to arduino compatible boards without the need for a flash programmer. 
-
+![9p Header](https://github.com/Spark-Concepts/xPRO/blob/master/wiki/20140913_222040.jpg)
 Then simply start XLoader.exe, pick a hex file and press upload. That’s it
 
 ## Update firmware using AVR Studio with an AVRISPMKII programmer

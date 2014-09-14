@@ -2,6 +2,11 @@
 
 ## Update firmware using [XLoader](http://xloader.russemotto.com/)
 ![XLoader](https://github.com/Spark-Concepts/xPRO/blob/master/wiki/XLoader.JPG)
+
+[XLoader](http://xloader.russemotto.com/) is a simple program that can be used to upload your own [*.hex files](https://github.com/Spark-Concepts/xPRO/tree/master/Firmware) to arduino compatible boards without the need for a flash programmer. 
+
+Then simply start XLoader.exe, pick a hex file and press upload. That’s it
+
 ## Update firmware using [Arduino UNO configured as an ISP](http://arduino.cc/en/Tutorial/ArduinoISP)
 ## Turn your xPRO into an Arduino
 

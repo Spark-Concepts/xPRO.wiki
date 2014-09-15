@@ -24,7 +24,7 @@ Please come visit / join any or all of the above.
 
 ### Discussion Topics and Reference Pages
 * [xPRO Data Sheets](xPRO Data-Sheets)
-* [Hardware and Mechanical](xPRO-Hardware-Information)
+* [Hardware and Mechanical](https://github.com/Spark-Concepts/xPRO/wiki/1.-What-is-CNC-xPRO#hardware-and-other-technical-details)
 * [G-Code](http://www.openbuilds.com/threads/g-code.356/)
 * [Example OX CNC Build](http://www.openbuilds.com/builds/openbuilds-ox-cnc-machine.341/)
 * [Licensing](http://creativecommons.org/licenses/by-nc-sa/4.0/)

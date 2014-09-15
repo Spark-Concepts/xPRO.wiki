@@ -30,7 +30,7 @@ Please come visit / join any or all of the above.
 * [Licensing](http://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 ### Resources
-* [xPRO Projects](xPRO-Projects) List your project here!
+* [xPRO Projects](http://www.spark-concepts.com/forums/) List your project here!
 * [Stepper Motors and Power Supplies](Stepper-Motors-and-Power-Supplies)
 
 

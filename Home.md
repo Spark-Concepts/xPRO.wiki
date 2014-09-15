@@ -15,7 +15,6 @@ Please come visit / join any or all of the above.
 ### Getting Started and Basic Setup
 * [What is xPRO?](1. What-is-CNC-XPRO) -  A hardware description
 * [Connecting xPRO](2. Connecting-CNC-xPRO)
-* [Configuring xPRO](CNC-xPRO-Configuration)
 * [Troubleshooting](Troubleshooting)
 
 ### Programming and Updating Firmware
@@ -23,7 +22,7 @@ Please come visit / join any or all of the above.
 * [Firmware Download Page](https://github.com/Spark-Concepts/xPRO/tree/master/Firmware)
 
 ### Discussion Topics and Reference Pages
-* [xPRO Data Sheets](xPRO Data-Sheets)
+* [xPRO Data Sheets](https://github.com/Spark-Concepts/xPRO/tree/master/Datasheets)
 * [Hardware and Mechanical](https://github.com/Spark-Concepts/xPRO/wiki/1.-What-is-CNC-xPRO#hardware-and-other-technical-details)
 * [G-Code](http://www.openbuilds.com/threads/g-code.356/)
 * [Example OX CNC Build](http://www.openbuilds.com/builds/openbuilds-ox-cnc-machine.341/)

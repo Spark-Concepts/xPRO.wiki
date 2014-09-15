@@ -20,7 +20,7 @@ Please come visit / join any or all of the above.
 * [Troubleshooting](Troubleshooting)
 
 ### Programming and Updating Firmware
-* [Updating Firmware (GRBL)](https://github.com/Spark-Concepts/xPRO/wiki/Updating-Firmware)
+* [Updating GRBL Firmware](https://github.com/Spark-Concepts/xPRO/wiki/Updating-Firmware)
 * [Firmware Download Page](https://github.com/Spark-Concepts/xPRO/tree/master/Firmware)
 
 ### Discussion Topics and Reference Pages

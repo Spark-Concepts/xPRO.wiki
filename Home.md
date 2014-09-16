@@ -22,6 +22,7 @@ Please come visit / join any or all of the above.
 ### Programming and Updating Firmware
 * [Updating GRBL Firmware](https://github.com/Spark-Concepts/xPRO/wiki/3.-Updating-GRBL-Firmware)
 * [Firmware Download Page](https://github.com/Spark-Concepts/xPRO/tree/master/Firmware)
+* [Programming xPRO in Arduino](https://github.com/Spark-Concepts/xPRO/wiki/3.-Updating-GRBL-Firmware#or-use-your-xpro-as-an-arduino)
 
 ### Discussion Topics and Reference Pages
 * [xPRO Data Sheets](https://github.com/Spark-Concepts/xPRO/tree/master/Datasheets)

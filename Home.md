@@ -1,6 +1,6 @@
-**Take your CNC router to the next level with Spark Concepts' original CNC xPRO driver**
+# **Welcome to the CNC xPRO wiki!**
 
-Welcome to the CNC xPRO wiki!
+**Take your CNC router to the next level with Spark Concepts' original CNC xPRO driver**
 
 This wiki is the CNC xPRO user manual and hook-up guide. We (Spark Concepts) maintain it, but it's an open wiki. If you want to post wiki-type stuff, feel free to do it here. Please let us know via a github Issue if it's anything major. Github Issues are good for requested changes and discussions.
 

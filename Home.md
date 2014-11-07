@@ -19,6 +19,10 @@ Please come visit / join any or all of the above.
 * [Mechanical Drawing](https://github.com/Spark-Concepts/xPRO/blob/master/Drawings/CNCxPro_2V2_Drawing_Top.pdf?raw=true)
 * [Troubleshooting](https://github.com/Spark-Concepts/xPRO/wiki/5.-Troubleshooting)
 
+### Schematics
+* [xPro V1](https://github.com/Spark-Concepts/xPRO/blob/master/Schematics/V1_CNCxPro_Schematic.pdf?raw=true)
+* [xPro V2](https://github.com/Spark-Concepts/xPRO/blob/master/Schematics/V2_CNCxPro_Schematic.pdf?raw=true)
+
 ### Programming and Updating Firmware
 * [Updating GRBL Firmware](https://github.com/Spark-Concepts/xPRO/wiki/3.-Updating-GRBL-Firmware)
 * [Firmware Download Page](https://github.com/Spark-Concepts/xPRO/tree/master/Firmware)

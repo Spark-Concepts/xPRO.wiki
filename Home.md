@@ -22,7 +22,7 @@ Please come visit / join any or all of the above.
 ### Schematics
 * [xPro V1](https://github.com/Spark-Concepts/xPRO/blob/master/Schematics/V1_CNCxPro_Schematic.pdf?raw=true)
 * [xPro V2](https://github.com/Spark-Concepts/xPRO/blob/master/Schematics/V2_CNCxPro_Schematic.pdf?raw=true)
-* [xPro V3.2](https://github.com/Spark-Concepts/xPRO/blob/master/Schematics/3V2_CNCxPro_Schematic.pdf?raw=true)
+* [xPro V3](https://github.com/Spark-Concepts/xPRO/blob/master/Schematics/3V2_CNCxPro_Schematic.pdf?raw=true)
 
 ### Programming and Updating Firmware
 * [Updating GRBL Firmware](https://github.com/Spark-Concepts/xPRO/wiki/3.-Updating-GRBL-Firmware)
